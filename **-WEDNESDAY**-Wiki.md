@@ -1,0 +1,1 @@
+This is sample wiki created on wednesday
